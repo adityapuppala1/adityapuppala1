@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="590" height="300" viewBox="0 0 590 300" role="img" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f5f3ff"/></linearGradient><linearGradient id="rainbow" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0891b2"/><stop offset=".5" stop-color="#7c3aed"/><stop offset="1" stop-color="#db2777"/></linearGradient><linearGradient id="vb" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#0891b2"/><stop offset=".6" stop-color="#7c3aed"/><stop offset="1" stop-color="#db2777"/></linearGradient></defs>
+<style>.bar{animation:g 1s cubic-bezier(.2,.8,.2,1) backwards;transform-box:fill-box;transform-origin:bottom}@keyframes g{from{transform:scaleY(0)}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x="0.5" y="0.5" width="589" height="299" rx="16" fill="url(#bg)" stroke="#d8dee9"/>
+<rect x="24" y="0.5" width="542" height="3" rx="1.5" fill="url(#rainbow)"/>
+<text x="28" y="42" font-size="13" letter-spacing="2" fill="#64748b" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace">CONTRIBUTIONS BY MONTH</text>
+<text x="566" y="42" font-size="12.5" text-anchor="end" fill="#64748b">peak: <tspan font-weight="700" fill="#db2777">October</tspan></text>
+<path d="M34 165H566" stroke="#e2e8f0" stroke-dasharray="3 4"/>
+<path d="M34 80H566" stroke="#e2e8f0" stroke-dasharray="3 4"/>
+<rect class="bar" style="animation-delay:0.00s" x="40" y="248" width="30" height="2" rx="6" fill="#e2e8f0"/>
+<text x="55.0" y="270" font-size="11.5" text-anchor="middle" fill="#64748b">Dec</text>
+<rect class="bar" style="animation-delay:0.06s" x="84" y="248" width="30" height="2" rx="6" fill="#e2e8f0"/>
+<text x="99.0" y="270" font-size="11.5" text-anchor="middle" fill="#64748b">Jan</text>
+<rect class="bar" style="animation-delay:0.12s" x="128" y="248" width="30" height="2" rx="6" fill="#e2e8f0"/>
+<text x="143.0" y="270" font-size="11.5" text-anchor="middle" fill="#64748b">Feb</text>
+<rect class="bar" style="animation-delay:0.18s" x="172" y="248" width="30" height="2" rx="6" fill="#e2e8f0"/>
+<text x="187.0" y="270" font-size="11.5" text-anchor="middle" fill="#64748b">Mar</text>
+<rect class="bar" style="animation-delay:0.24s" x="216" y="248" width="30" height="2" rx="6" fill="#e2e8f0"/>
+<text x="231.0" y="270" font-size="11.5" text-anchor="middle" fill="#64748b">Apr</text>
+<rect class="bar" style="animation-delay:0.30s" x="260" y="248" width="30" height="2" rx="6" fill="url(#vb)"/>
+<text x="275.0" y="240" font-size="11.5" font-weight="700" text-anchor="middle" fill="#0f172a">2</text>
+<text x="275.0" y="270" font-size="11.5" text-anchor="middle" fill="#64748b">May</text>
+<rect class="bar" style="animation-delay:0.36s" x="304" y="248" width="30" height="2" rx="6" fill="url(#vb)"/>
+<text x="319.0" y="240" font-size="11.5" font-weight="700" text-anchor="middle" fill="#0f172a">5</text>
+<text x="319.0" y="270" font-size="11.5" text-anchor="middle" fill="#64748b">Jun</text>
+<rect class="bar" style="animation-delay:0.42s" x="348" y="244" width="30" height="6" rx="6" fill="url(#vb)"/>
+<text x="363.0" y="236" font-size="11.5" font-weight="700" text-anchor="middle" fill="#0f172a">39</text>
+<text x="363.0" y="270" font-size="11.5" text-anchor="middle" fill="#64748b">Jul</text>
+<rect class="bar" style="animation-delay:0.48s" x="392" y="205" width="30" height="45" rx="6" fill="url(#vb)"/>
+<text x="407.0" y="197" font-size="11.5" font-weight="700" text-anchor="middle" fill="#0f172a">318</text>
+<text x="407.0" y="270" font-size="11.5" text-anchor="middle" fill="#64748b">Aug</text>
+<rect class="bar" style="animation-delay:0.54s" x="436" y="180" width="30" height="70" rx="6" fill="url(#vb)"/>
+<text x="451.0" y="172" font-size="11.5" font-weight="700" text-anchor="middle" fill="#0f172a">492</text>
+<text x="451.0" y="270" font-size="11.5" text-anchor="middle" fill="#64748b">Sep</text>
+<rect class="bar" style="animation-delay:0.60s" x="480" y="80" width="30" height="170" rx="6" fill="url(#vb)"/>
+<text x="495.0" y="72" font-size="11.5" font-weight="700" text-anchor="middle" fill="#0f172a">1,193</text>
+<text x="495.0" y="270" font-size="11.5" text-anchor="middle" fill="#64748b">Oct</text>
+<rect class="bar" style="animation-delay:0.66s" x="524" y="183" width="30" height="67" rx="6" fill="url(#vb)"/>
+<text x="539.0" y="175" font-size="11.5" font-weight="700" text-anchor="middle" fill="#0f172a">470</text>
+<text x="539.0" y="270" font-size="11.5" text-anchor="middle" fill="#64748b">Nov</text>
+</svg>

@@ -1,4 +1,4 @@
-<!-- Design B (stats & architecture). Previous design: backups/README-design-a-polished.md and branch backup/design-a-polished -->
+<!-- Design B v2 (colourful stats, heatmap, scorecard). Previous design: backups/README-design-a-polished.md and branch backup/design-a-polished -->
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"/>
@@ -17,23 +17,54 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"/>
   <source media="(prefers-color-scheme: light)" srcset="assets/stats-light.svg"/>
-  <img alt="By the numbers: 2,519 contributions in 2026, 1,143 commits across 4 public flagships, 58 TimeSphere releases, 17 repositories, 14+ years shipping, $10M a year saved with an in-house HRMS." src="assets/stats-dark.svg" width="100%"/>
+  <img alt="By the numbers: 2,524 contributions in the last year, 1,143 commits across 4 public flagships, 58 TimeSphere releases, 17 repositories, 14+ years shipping, $10M a year saved with an in-house HRMS." src="assets/stats-dark.svg" width="100%"/>
 </picture>
 
+### 🔥 Contribution heatmap
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/heatmap-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="assets/heatmap-light.svg"/>
+  <img alt="Contribution heatmap for the last 12 months: 2,524 contributions over 83 active days, busiest from August to November 2026, best day 559 contributions on October 16." src="assets/heatmap-dark.svg" width="100%"/>
+</picture>
+
+### 🎯 Builder scorecard
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/scorecard-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="assets/scorecard-light.svg"/>
+  <img alt="Builder scorecard: consistency 59% (active 73 of 124 days since Aug 1), momentum 85% of the year's work in the last 90 days, focus 71% of public commits on TimeSphere; longest streak 8 days, best day 559, 30 contributions per active day, 2.8 releases a week." src="assets/scorecard-dark.svg" width="100%"/>
+</picture>
+
+### 📊 Activity charts
 <table>
+<tr>
+<td width="50%" valign="top">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/monthly-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="assets/monthly-light.svg"/>
+  <img alt="Contributions by month: Aug 318, Sep 492, Oct 1,193 (peak), Nov 470." src="assets/monthly-dark.svg" width="100%"/>
+</picture>
+</td>
+<td width="50%" valign="top">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/weekday-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="assets/weekday-light.svg"/>
+  <img alt="Contributions by weekday: Friday is busiest with 894 (35%)." src="assets/weekday-dark.svg" width="100%"/>
+</picture>
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg"/>
   <source media="(prefers-color-scheme: light)" srcset="assets/languages-light.svg"/>
-  <img alt="Languages across public flagship repos: TypeScript 72.5%, JavaScript 17.1%, SQL 7.0%, CSS 2.7%, Python 0.7%." src="assets/languages-dark.svg" width="100%"/>
+  <img alt="Languages: TypeScript 72.5%, JavaScript 17.1%, SQL 7.0%, CSS 2.7%, Python 0.7%." src="assets/languages-dark.svg" width="100%"/>
 </picture>
 </td>
 <td width="50%" valign="top">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/commits-dark.svg"/>
   <source media="(prefers-color-scheme: light)" srcset="assets/commits-light.svg"/>
-  <img alt="Commits per public flagship in 2026: TimeSphere 814, Waypoint OS 213, Navyix 65, Agent Space 51." src="assets/commits-dark.svg" width="100%"/>
+  <img alt="Commits per project in 2026: TimeSphere 814, Waypoint OS 213, Navyix 65, Agent Space 51." src="assets/commits-dark.svg" width="100%"/>
 </picture>
 </td>
 </tr>

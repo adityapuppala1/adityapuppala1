@@ -1,26 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="590" height="250" viewBox="0 0 590 250" role="img" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
-<style>.bar{animation:grow 1s cubic-bezier(.2,.8,.2,1) backwards}@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}@media (prefers-reduced-motion:reduce){.bar{animation:none}}</style>
-<rect x="0.5" y="0.5" width="589" height="249" rx="14" fill="#ffffff" stroke="#d0d7de"/>
-<text x="28" y="40" font-size="13" letter-spacing="2" fill="#59636e" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace">WHERE THE COMMITS WENT</text>
-<text x="28" y="64" font-size="13" fill="#59636e">Commits per public flagship, 2026</text>
-<text x="28" y="107" font-size="14.5" fill="#1f2328">TimeSphere</text>
-<rect x="150" y="94" width="290" height="18" rx="4" fill="#eaeef2"/>
-<rect class="bar" style="animation-delay:0.00s;transform-origin:150px 0" x="150" y="94" width="290" height="18" rx="4" fill="#0f766e"/>
-<text x="452" y="108" font-size="14" fill="#1f2328" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace">814</text>
-<text x="566" y="108" font-size="11.5" text-anchor="end" fill="#59636e">Jul–Nov 2026</text>
-<text x="28" y="145" font-size="14.5" fill="#1f2328">Waypoint OS</text>
-<rect x="150" y="132" width="290" height="18" rx="4" fill="#eaeef2"/>
-<rect class="bar" style="animation-delay:0.15s;transform-origin:150px 0" x="150" y="132" width="76" height="18" rx="4" fill="#1a7f37"/>
-<text x="452" y="146" font-size="14" fill="#1f2328" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace">213</text>
-<text x="566" y="146" font-size="11.5" text-anchor="end" fill="#59636e">Sep–Oct 2026</text>
-<text x="28" y="183" font-size="14.5" fill="#1f2328">Navyix</text>
-<rect x="150" y="170" width="290" height="18" rx="4" fill="#eaeef2"/>
-<rect class="bar" style="animation-delay:0.30s;transform-origin:150px 0" x="150" y="170" width="23" height="18" rx="4" fill="#8250df"/>
-<text x="452" y="184" font-size="14" fill="#1f2328" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace">65</text>
-<text x="566" y="184" font-size="11.5" text-anchor="end" fill="#59636e">Nov 2026</text>
-<text x="28" y="221" font-size="14.5" fill="#1f2328">Agent Space</text>
-<rect x="150" y="208" width="290" height="18" rx="4" fill="#eaeef2"/>
-<rect class="bar" style="animation-delay:0.45s;transform-origin:150px 0" x="150" y="208" width="18" height="18" rx="4" fill="#0969da"/>
-<text x="452" y="222" font-size="14" fill="#1f2328" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace">51</text>
-<text x="566" y="222" font-size="11.5" text-anchor="end" fill="#59636e">Sep 2026</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="590" height="300" viewBox="0 0 590 300" role="img" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f5f3ff"/></linearGradient><linearGradient id="rainbow" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0891b2"/><stop offset=".5" stop-color="#7c3aed"/><stop offset="1" stop-color="#db2777"/></linearGradient></defs>
+<style>.bar{animation:g 1s cubic-bezier(.2,.8,.2,1) backwards;transform-box:fill-box;transform-origin:left}@keyframes g{from{transform:scaleX(0)}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x="0.5" y="0.5" width="589" height="299" rx="16" fill="url(#bg)" stroke="#d8dee9"/>
+<rect x="24" y="0.5" width="542" height="3" rx="1.5" fill="url(#rainbow)"/>
+<text x="28" y="42" font-size="13" letter-spacing="2" fill="#64748b" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace">COMMITS PER PROJECT · 2026</text>
+<text x="28" y="86" font-size="15" font-weight="600" fill="#0f172a">TimeSphere</text><text x="28" y="105" font-size="11.5" fill="#64748b">Jul–Nov 2026</text><rect x="150" y="72" width="300" height="24" rx="12" fill="#e2e8f0"/><rect class="bar" style="animation-delay:0.00s" x="150" y="72" width="300" height="24" rx="12" fill="#0891b2"/><text x="562" y="90" font-size="17" font-weight="800" text-anchor="end" fill="#0891b2" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace">814</text>
+<text x="28" y="138" font-size="15" font-weight="600" fill="#0f172a">Waypoint OS</text><text x="28" y="157" font-size="11.5" fill="#64748b">Sep–Oct 2026</text><rect x="150" y="124" width="300" height="24" rx="12" fill="#e2e8f0"/><rect class="bar" style="animation-delay:0.12s" x="150" y="124" width="79" height="24" rx="12" fill="#059669"/><text x="562" y="142" font-size="17" font-weight="800" text-anchor="end" fill="#059669" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace">213</text>
+<text x="28" y="190" font-size="15" font-weight="600" fill="#0f172a">Navyix</text><text x="28" y="209" font-size="11.5" fill="#64748b">Nov 2026</text><rect x="150" y="176" width="300" height="24" rx="12" fill="#e2e8f0"/><rect class="bar" style="animation-delay:0.24s" x="150" y="176" width="24" height="24" rx="12" fill="#7c3aed"/><text x="562" y="194" font-size="17" font-weight="800" text-anchor="end" fill="#7c3aed" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace">65</text>
+<text x="28" y="242" font-size="15" font-weight="600" fill="#0f172a">Agent Space</text><text x="28" y="261" font-size="11.5" fill="#64748b">Sep 2026</text><rect x="150" y="228" width="300" height="24" rx="12" fill="#e2e8f0"/><rect class="bar" style="animation-delay:0.36s" x="150" y="228" width="19" height="24" rx="12" fill="#db2777"/><text x="562" y="246" font-size="17" font-weight="800" text-anchor="end" fill="#db2777" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace">51</text>
+<text x="28" y="282" font-size="11.5" fill="#64748b">1,143 public commits · TimeSphere built solo</text>
 </svg>
