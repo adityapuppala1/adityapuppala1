@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Aditya%20Teja&fontColor=ffffff&fontSize=52&fontAlignY=36&desc=AI%20Engineer%20%26%20Solutions%20Architect&descAlignY=58&descSize=18" alt="Aditya Teja"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Aditya%20Teja&fontColor=ffffff&fontSize=52&fontAlignY=36&desc=AI%20Engineer%20and%20Solutions%20Architect&descAlignY=58&descSize=18" alt="Aditya Teja"/>
 </p>
 
 <p align="center">
