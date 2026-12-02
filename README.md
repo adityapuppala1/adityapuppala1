@@ -17,7 +17,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"/>
   <source media="(prefers-color-scheme: light)" srcset="assets/stats-light.svg"/>
-  <img alt="By the numbers: 2,524 contributions in the last year, 1,143 commits across 4 public flagships, 58 TimeSphere releases, 17 repositories, 14+ years shipping, $10M a year saved with an in-house HRMS." src="assets/stats-dark.svg" width="100%"/>
+  <img alt="By the numbers: 2,524 contributions in the last year, 2,036 commits across 12 projects, 58 TimeSphere releases, 17 repositories, 14+ years shipping, $10M a year saved with an in-house HRMS." src="assets/stats-dark.svg" width="100%"/>
 </picture>
 
 ### 🔥 Contribution heatmap
@@ -35,6 +35,12 @@
 </picture>
 
 ### 📊 Activity charts
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/portfolio-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="assets/portfolio-light.svg"/>
+  <img alt="Commits across all 12 projects: 2,036 total, 1,143 public and 893 private. TimeSphere 814, IndTrana 668, Waypoint OS 213, SaaS ERP 113, Navyix 65, Agent Space 51, SRider 38, space-tech site 20, Account Guardian 18, QA Audit Portal 16, DataMask AI 12, Vanika AI 8." src="assets/portfolio-dark.svg" width="100%"/>
+</picture>
+
 <table>
 <tr>
 <td width="50%" valign="top">
@@ -151,6 +157,14 @@ Free, AI-native companion for life's big transitions — one clear next step at 
 | [Agent Space](https://github.com/adityapuppala1/Ai-Agents-Space) | `main` | Sep 15, 2026 | Approvals inbox, tamper-evident audit log, MCP server |
 
 ### 🔒 Products & client work (private repos)
+Code is private; the metrics below are live from the repos.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/private-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="assets/private-light.svg"/>
+  <img alt="Private products with metrics: IndTrana 668 commits, multi-tenant SaaS ERP 113, SRider 38, space-tech website 20, Account Guardian 18, QA Audit Portal 16, DataMask AI 12, Vanika AI 8; 893 private commits in total." src="assets/private-dark.svg" width="100%"/>
+</picture>
+
 <table>
 <tr>
 <td width="50%" valign="top">
