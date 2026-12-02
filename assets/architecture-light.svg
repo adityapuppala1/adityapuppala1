@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" role="img" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+<style>.flow{stroke-dasharray:6 6;animation:dash 1.2s linear infinite}@keyframes dash{to{stroke-dashoffset:-12}}@media (prefers-reduced-motion:reduce){.flow{animation:none}}</style>
+<rect x="0.5" y="0.5" width="1199" height="599" rx="14" fill="#ffffff" stroke="#d0d7de"/>
+<text x="40" y="48" font-size="13" letter-spacing="2" fill="#59636e" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace">ARCHITECTURE MAP</text>
+<text x="40" y="76" font-size="20" font-weight="600" fill="#1f2328">Eight products, one shared idea: AI you can trust in production</text>
+<rect x="40" y="104" width="250" height="92" rx="12" fill="#f6f8fa" stroke="#0f766e" stroke-width="1.5"/>
+<text x="58" y="138" font-size="17" font-weight="600" fill="#1f2328">TimeSphere</text>
+<text x="58" y="162" font-size="13" fill="#59636e">Work, time &amp; budgets + AI</text>
+<rect x="58" y="170" width="143" height="18" rx="9" fill="none" stroke="#1a7f37"/><text x="130" y="183" font-size="11" text-anchor="middle" fill="#1a7f37">public · solo-built</text>
+<rect x="324" y="104" width="250" height="92" rx="12" fill="#f6f8fa" stroke="#0969da" stroke-width="1.5"/>
+<text x="342" y="138" font-size="17" font-weight="600" fill="#1f2328">Agent Space</text>
+<text x="342" y="162" font-size="13" fill="#59636e">Command center for AI coders</text>
+<rect x="342" y="170" width="143" height="18" rx="9" fill="none" stroke="#1a7f37"/><text x="414" y="183" font-size="11" text-anchor="middle" fill="#1a7f37">public · MCP server</text>
+<rect x="626" y="104" width="250" height="92" rx="12" fill="#f6f8fa" stroke="#8250df" stroke-width="1.5"/>
+<text x="644" y="138" font-size="17" font-weight="600" fill="#1f2328">DataMask AI</text>
+<text x="644" y="162" font-size="13" fill="#59636e">Find, mask &amp; verify PII</text>
+<rect x="644" y="170" width="157" height="18" rx="9" fill="none" stroke="#59636e"/><text x="722" y="183" font-size="11" text-anchor="middle" fill="#59636e">private · multi-agent</text>
+<rect x="910" y="104" width="250" height="92" rx="12" fill="#f6f8fa" stroke="#9a6700" stroke-width="1.5"/>
+<text x="928" y="138" font-size="17" font-weight="600" fill="#1f2328">Account Guardian</text>
+<text x="928" y="162" font-size="13" fill="#59636e">Breach checks + browser agent</text>
+<rect x="928" y="170" width="157" height="18" rx="9" fill="none" stroke="#59636e"/><text x="1006" y="183" font-size="11" text-anchor="middle" fill="#59636e">private · local-first</text>
+<rect x="40" y="466" width="250" height="92" rx="12" fill="#f6f8fa" stroke="#8250df" stroke-width="1.5"/>
+<text x="58" y="500" font-size="17" font-weight="600" fill="#1f2328">Vanika AI</text>
+<text x="58" y="524" font-size="13" fill="#59636e">Robots from plain language</text>
+<rect x="58" y="532" width="116" height="18" rx="9" fill="none" stroke="#59636e"/><text x="116" y="545" font-size="11" text-anchor="middle" fill="#59636e">private · ROS 2</text>
+<rect x="324" y="466" width="250" height="92" rx="12" fill="#f6f8fa" stroke="#9a6700" stroke-width="1.5"/>
+<text x="342" y="500" font-size="17" font-weight="600" fill="#1f2328">IndTrana</text>
+<text x="342" y="524" font-size="13" fill="#59636e">Disaster readiness drills</text>
+<rect x="342" y="532" width="150" height="18" rx="9" fill="none" stroke="#59636e"/><text x="417" y="545" font-size="11" text-anchor="middle" fill="#59636e">private · geospatial</text>
+<rect x="626" y="466" width="250" height="92" rx="12" fill="#f6f8fa" stroke="#1a7f37" stroke-width="1.5"/>
+<text x="644" y="500" font-size="17" font-weight="600" fill="#1f2328">Navyix</text>
+<text x="644" y="524" font-size="13" fill="#59636e">Explainable release readiness</text>
+<rect x="644" y="532" width="116" height="18" rx="9" fill="none" stroke="#1a7f37"/><text x="702" y="545" font-size="11" text-anchor="middle" fill="#1a7f37">public · NestJS</text>
+<rect x="910" y="466" width="250" height="92" rx="12" fill="#f6f8fa" stroke="#0f766e" stroke-width="1.5"/>
+<text x="928" y="500" font-size="17" font-weight="600" fill="#1f2328">Waypoint OS</text>
+<text x="928" y="524" font-size="13" fill="#59636e">Life-transition companion</text>
+<rect x="928" y="532" width="157" height="18" rx="9" fill="none" stroke="#1a7f37"/><text x="1006" y="545" font-size="11" text-anchor="middle" fill="#1a7f37">public · safety-first</text>
+<rect x="40" y="254" width="1120" height="156" rx="16" fill="#eef2f6" stroke="#0f766e" stroke-width="2"/>
+<text x="600" y="290" font-size="19" font-weight="700" text-anchor="middle" fill="#1f2328">Trust layer</text>
+<text x="600" y="314" font-size="13.5" text-anchor="middle" fill="#59636e">The same guarantees, designed once and reused in every product</text>
+<rect x="64" y="332" width="252" height="58" rx="10" fill="#ffffff" stroke="#d0d7de"/><text x="190" y="356" font-size="14.5" font-weight="600" text-anchor="middle" fill="#0f766e">Human approvals</text><text x="190" y="376" font-size="12" text-anchor="middle" fill="#59636e">agents propose, people decide</text>
+<rect x="336" y="332" width="252" height="58" rx="10" fill="#ffffff" stroke="#d0d7de"/><text x="462" y="356" font-size="14.5" font-weight="600" text-anchor="middle" fill="#0f766e">Audit trail &amp; undo</text><text x="462" y="376" font-size="12" text-anchor="middle" fill="#59636e">every action is recorded</text>
+<rect x="608" y="332" width="252" height="58" rx="10" fill="#ffffff" stroke="#d0d7de"/><text x="734" y="356" font-size="14.5" font-weight="600" text-anchor="middle" fill="#0f766e">Budgets &amp; BYO keys</text><text x="734" y="376" font-size="12" text-anchor="middle" fill="#59636e">cost caps, your own model</text>
+<rect x="880" y="332" width="252" height="58" rx="10" fill="#ffffff" stroke="#d0d7de"/><text x="1006" y="356" font-size="14.5" font-weight="600" text-anchor="middle" fill="#0f766e">Safe retries</text><text x="1006" y="376" font-size="12" text-anchor="middle" fill="#59636e">bounded retries, circuit breakers</text>
+<path class="flow" d="M165.0 196 V254" stroke="#0f766e" stroke-width="1.6" fill="none"/>
+<path class="flow" d="M449.0 196 V254" stroke="#0f766e" stroke-width="1.6" fill="none"/>
+<path class="flow" d="M751.0 196 V254" stroke="#0f766e" stroke-width="1.6" fill="none"/>
+<path class="flow" d="M1035.0 196 V254" stroke="#0f766e" stroke-width="1.6" fill="none"/>
+<path class="flow" d="M165.0 410 V466" stroke="#0f766e" stroke-width="1.6" fill="none"/>
+<path class="flow" d="M449.0 410 V466" stroke="#0f766e" stroke-width="1.6" fill="none"/>
+<path class="flow" d="M751.0 410 V466" stroke="#0f766e" stroke-width="1.6" fill="none"/>
+<path class="flow" d="M1035.0 410 V466" stroke="#0f766e" stroke-width="1.6" fill="none"/>
+<text x="600" y="586" font-size="12.5" text-anchor="middle" fill="#59636e">Built on LangGraph · MCP · RAG · Azure OpenAI · FastAPI · NestJS · Next.js · PostgreSQL · Docker</text>
+</svg>

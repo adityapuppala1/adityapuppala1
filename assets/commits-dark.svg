@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="590" height="250" viewBox="0 0 590 250" role="img" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+<style>.bar{animation:grow 1s cubic-bezier(.2,.8,.2,1) backwards}@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}@media (prefers-reduced-motion:reduce){.bar{animation:none}}</style>
+<rect x="0.5" y="0.5" width="589" height="249" rx="14" fill="#0d1117" stroke="#30363d"/>
+<text x="28" y="40" font-size="13" letter-spacing="2" fill="#8b949e" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace">WHERE THE COMMITS WENT</text>
+<text x="28" y="64" font-size="13" fill="#8b949e">Commits per public flagship, 2026</text>
+<text x="28" y="107" font-size="14.5" fill="#e6edf3">TimeSphere</text>
+<rect x="150" y="94" width="290" height="18" rx="4" fill="#21262d"/>
+<rect class="bar" style="animation-delay:0.00s;transform-origin:150px 0" x="150" y="94" width="290" height="18" rx="4" fill="#2dd4bf"/>
+<text x="452" y="108" font-size="14" fill="#e6edf3" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace">814</text>
+<text x="566" y="108" font-size="11.5" text-anchor="end" fill="#8b949e">Jul–Nov 2026</text>
+<text x="28" y="145" font-size="14.5" fill="#e6edf3">Waypoint OS</text>
+<rect x="150" y="132" width="290" height="18" rx="4" fill="#21262d"/>
+<rect class="bar" style="animation-delay:0.15s;transform-origin:150px 0" x="150" y="132" width="76" height="18" rx="4" fill="#3fb950"/>
+<text x="452" y="146" font-size="14" fill="#e6edf3" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace">213</text>
+<text x="566" y="146" font-size="11.5" text-anchor="end" fill="#8b949e">Sep–Oct 2026</text>
+<text x="28" y="183" font-size="14.5" fill="#e6edf3">Navyix</text>
+<rect x="150" y="170" width="290" height="18" rx="4" fill="#21262d"/>
+<rect class="bar" style="animation-delay:0.30s;transform-origin:150px 0" x="150" y="170" width="23" height="18" rx="4" fill="#a371f7"/>
+<text x="452" y="184" font-size="14" fill="#e6edf3" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace">65</text>
+<text x="566" y="184" font-size="11.5" text-anchor="end" fill="#8b949e">Nov 2026</text>
+<text x="28" y="221" font-size="14.5" fill="#e6edf3">Agent Space</text>
+<rect x="150" y="208" width="290" height="18" rx="4" fill="#21262d"/>
+<rect class="bar" style="animation-delay:0.45s;transform-origin:150px 0" x="150" y="208" width="18" height="18" rx="4" fill="#58a6ff"/>
+<text x="452" y="222" font-size="14" fill="#e6edf3" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace">51</text>
+<text x="566" y="222" font-size="11.5" text-anchor="end" fill="#8b949e">Sep 2026</text>
+</svg>

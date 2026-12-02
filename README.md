@@ -1,31 +1,95 @@
+<!-- Design B (stats & architecture). Previous design: backups/README-design-a-polished.md and branch backup/design-a-polished -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Aditya%20Teja&fontColor=ffffff&fontSize=52&fontAlignY=36&desc=AI%20Engineer%20and%20Solutions%20Architect&descAlignY=58&descSize=18" alt="Aditya Teja"/>
-</p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=2C9CDB&center=true&vCenter=true&width=640&lines=Building+agentic+AI+that+asks+before+it+acts;LangGraph+%C2%B7+MCP+%C2%B7+RAG+%C2%B7+Azure+OpenAI;Solo-built+TimeSphere%3A+timesheets+%2B+AI+in+one+system;AI+TPM+%40+HICS+Technologies+%C2%B7+Hyderabad" alt="Typing intro"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg"/>
+  <img alt="Aditya Teja — AI Engineer and Solutions Architect. An agent console plans a change, waits for human approval, acts and writes an audit trail." src="assets/hero-dark.svg" width="100%"/>
+</picture>
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/aditya-teja-4970129b/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="profile.yaml"><img src="https://img.shields.io/badge/For_agents-profile.yaml-2dd4bf?style=for-the-badge&logo=yaml&logoColor=white"/></a>
   <img src="https://img.shields.io/badge/Open%20to-AI%20Architecture%20conversations-2C5364?style=for-the-badge"/>
+  <img src="https://komarev.com/ghpvc/?username=adityapuppala1&label=Profile%20views&color=0e75b6&style=for-the-badge" alt="Profile views"/>
 </p>
 
-### 👋 About me
-I build AI that does real work inside companies — and make it safe to trust. My agents **ask before they act, leave an audit trail, retry safely and stay inside a budget**. 14+ years shipping enterprise platforms; today I lead AI product delivery at HICS Technologies, hands-on as architect and developer.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="assets/stats-light.svg"/>
+  <img alt="By the numbers: 2,519 contributions in 2026, 1,143 commits across 4 public flagships, 58 TimeSphere releases, 17 repositories, 14+ years shipping, $10M a year saved with an in-house HRMS." src="assets/stats-dark.svg" width="100%"/>
+</picture>
 
-### 🚀 Featured work
+<table>
+<tr>
+<td width="50%" valign="top">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="assets/languages-light.svg"/>
+  <img alt="Languages across public flagship repos: TypeScript 72.5%, JavaScript 17.1%, SQL 7.0%, CSS 2.7%, Python 0.7%." src="assets/languages-dark.svg" width="100%"/>
+</picture>
+</td>
+<td width="50%" valign="top">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/commits-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="assets/commits-light.svg"/>
+  <img alt="Commits per public flagship in 2026: TimeSphere 814, Waypoint OS 213, Navyix 65, Agent Space 51." src="assets/commits-dark.svg" width="100%"/>
+</picture>
+</td>
+</tr>
+</table>
+
+### 👋 About me
+I build AI that does real work inside companies — and make it safe to trust. 14+ years shipping enterprise platforms (ACT Fibernet, 2012–2026); today I lead AI product delivery at **HICS Technologies**, hands-on as architect and developer.
+
 <table>
 <tr>
 <td width="50%" valign="top">
 
-**[⏱️ TimeSphere](https://github.com/adityapuppala1/TimeSheet)**<br/>
+**👤 For humans**
+- **Now:** AI Technical Project Manager @ HICS — RFP-readiness agents, Copilot Studio knowledge agents, multimodal RAG on Microsoft Foundry
+- **Building:** TimeSphere (solo, 58 releases) and open-source agent tooling
+- **Known for:** turning AI demos into systems a business can audit
+- **Ask me about:** agent guardrails, MCP servers, RAG that holds up in production
+
+</td>
+<td width="50%" valign="top">
+
+**🤖 For agents**
+```yaml
+role: AI Engineer & Solutions Architect
+stack: [LangGraph, MCP, RAG, Azure OpenAI]
+principles:
+  - agents propose, humans approve
+  - audit trail + undo on every action
+  - budgets & bring-your-own keys
+  - bounded retries, circuit breakers
+full_profile: ./profile.yaml
+```
+
+</td>
+</tr>
+</table>
+
+### 🗺️ How my products fit together
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/architecture-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="assets/architecture-light.svg"/>
+  <img alt="Architecture map: TimeSphere, Agent Space, DataMask AI, Account Guardian, Vanika AI, IndTrana, Navyix and Waypoint OS all sit on a shared trust layer of human approvals, audit trail and undo, budgets and BYO keys, and safe retries." src="assets/architecture-dark.svg" width="100%"/>
+</picture>
+
+### 🚀 Featured work (public)
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**[⏱️ TimeSphere](https://github.com/adityapuppala1/TimeSheet)** · `814 commits` `58 releases`<br/>
 Timesheets, Jira-style tickets, Gantt, capacity and budgets in one system — effort is *measured*, not estimated. Opt-in BYO-key AI: auto-triage, "Ask AI" search, PRD drafting. **Built & launched solo.**<br/><br/>
 <img src="https://img.shields.io/badge/React_19-20232A?logo=react&logoColor=61DAFB"/> <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white"/> <img src="https://img.shields.io/badge/Prisma-2D3748?logo=prisma&logoColor=white"/> <img src="https://img.shields.io/badge/MCP-server-6E40C9"/>
 </td>
 <td width="50%" valign="top">
 
-**[🛰️ Agent Space](https://github.com/adityapuppala1/Ai-Agents-Space)**<br/>
+**[🛰️ Agent Space](https://github.com/adityapuppala1/Ai-Agents-Space)** · `51 commits` `MCP · 11 tools`<br/>
 Local-first command center for AI coding agents (Claude Code, Codex, Copilot): approvals inbox, tamper-evident audit log, circuit breakers, bounded retries and an MCP server with 11 tools.<br/><br/>
 <img src="https://img.shields.io/badge/Three.js-000000?logo=threedotjs&logoColor=white"/> <img src="https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white"/> <img src="https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white"/> <img src="https://img.shields.io/badge/Playwright-2EAD33?logo=playwright&logoColor=white"/>
 </td>
@@ -33,18 +97,27 @@ Local-first command center for AI coding agents (Claude Code, Codex, Copilot): a
 <tr>
 <td width="50%" valign="top">
 
-**[🧭 Navyix](https://github.com/adityapuppala1/Ai-Navyix)**<br/>
+**[🧭 Navyix](https://github.com/adityapuppala1/Ai-Navyix)** · `65 commits`<br/>
 Links requirements, design decisions, builds and test evidence into explainable readiness assessments. One-click install on Windows, macOS and Linux.<br/><br/>
 <img src="https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white"/> <img src="https://img.shields.io/badge/NestJS-E0234E?logo=nestjs&logoColor=white"/> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white"/>
 </td>
 <td width="50%" valign="top">
 
-**[🌱 Waypoint](https://github.com/adityapuppala1/Ai-WayPoint-OS)**<br/>
+**[🌱 Waypoint](https://github.com/adityapuppala1/Ai-WayPoint-OS)** · `213 commits`<br/>
 Free, AI-native companion for life's big transitions — one clear next step at a time, with help lines and scam checks that work even when AI is off.<br/><br/>
 <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white"/> <img src="https://img.shields.io/badge/pnpm-F69220?logo=pnpm&logoColor=white"/> <img src="https://img.shields.io/badge/Safety--first-AI-2C5364"/>
 </td>
 </tr>
 </table>
+
+
+### 🟢 Shipping now
+| Project | Latest | When | What changed |
+|---|---|---|---|
+| [TimeSphere](https://github.com/adityapuppala1/TimeSheet) | `v7.0.1` | Nov 25, 2026 | Security upgrade (Vite 8.3.8, Vitest 4.1.12); dev server never exposed |
+| [Navyix](https://github.com/adityapuppala1/Ai-Navyix) | `main` | Nov 14, 2026 | One-click installers for Windows, macOS and Linux |
+| [Waypoint OS](https://github.com/adityapuppala1/Ai-WayPoint-OS) | `main` | Oct 1, 2026 | Safety-first flows: help lines and scam checks that work with AI off |
+| [Agent Space](https://github.com/adityapuppala1/Ai-Agents-Space) | `main` | Sep 15, 2026 | Approvals inbox, tamper-evident audit log, MCP server |
 
 ### 🔒 Products & client work (private repos)
 <table>
@@ -101,6 +174,14 @@ A single-page marketing site presenting a space-infrastructure company's program
 
 </details>
 
+
+### 📈 Milestones
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/timeline-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="assets/timeline-light.svg"/>
+  <img alt="Milestones: 2012 joined ACT Fibernet; 2017–21 Best Team Leader three times; 2023 Deputy Manager SDE II; 2023–26 OTT and VAS revenue with 11+ partners; July 2026 TimeSphere first commit; August 2026 joined HICS; September 2026 Agent Space and Waypoint; November 2026 Navyix and TimeSphere 7.0." src="assets/timeline-dark.svg" width="100%"/>
+</picture>
+
 ### 🏆 Career highlights
 - **Launched TimeSphere solo** – in week one a 22-person team ran on it with zero SLA breaches and zero reopened tickets; 8 releases in the first month
 - **Enterprise AI delivery at HICS** – an RFP-readiness agent (10 criteria, 40 checks, English–Japanese), a Copilot Studio knowledge agent that passed 5/5 acceptance tests, multimodal RAG on Microsoft Foundry, and Power Platform automation for a global automotive manufacturer
@@ -108,6 +189,14 @@ A single-page marketing site presenting a space-infrastructure company's program
 - **In-house HRMS** – replaced a third-party HRMS for **10,000+ employees**, saving **$10M/year** with 95% adoption
 - **Internal GenAI assistants** for HR, customer care and telesales – multi-agent routing and RAG with 95% answer accuracy
 - **Leadership** – led 20-person teams; Best Team Leader (2017, 2019, 2021), Best IT Wizard (2022), Best IT Optimizer (2024)
+
+
+### 🐍 Contribution activity
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/adityapuppala1/adityapuppala1/output/github-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/adityapuppala1/adityapuppala1/output/github-snake.svg"/>
+  <img alt="Contribution graph eaten by a snake" src="https://raw.githubusercontent.com/adityapuppala1/adityapuppala1/output/github-snake.svg"/>
+</picture>
 
 ### 🧠 AI stack
 <p>
@@ -129,4 +218,5 @@ A single-page marketing site presenting a space-infrastructure company's program
   <img src="https://skillicons.dev/icons?i=py,fastapi,ts,js,react,nextjs,nodejs,express,nestjs,prisma,postgres,mysql,mongodb,sqlite,docker,linux,azure,aws,githubactions,tailwind,threejs,angular&perline=11" alt="Skills"/>
 </p>
 
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,50:203A43,100:0F2027&height=100&section=footer"/></p>
+
+<p align="center"><sub>Every graphic on this page is a self-hosted SVG — no third-party stats service to break. Data refreshed Dec 2026.</sub></p>
